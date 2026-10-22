@@ -1,0 +1,9 @@
+#+title: Monkey
+
+* How to edit scripts with your favorite editor?
+https://violentmonkey.github.io/posts/how-to-edit-scripts-with-your-favorite-editor/
+2.2. Drag .user.js file into the browser toolbar or tab label area
+
+    In Chrome-like browsers you must enable “Allow access to file URLs” in Violentmonkey’s details in chrome://extensions page first. Since this is dangerous (any userscript will be able to read any local file via GM_xmlhttpRequest), you may want to use the other methods instead.
+
+    In modern Firefox-like browsers don’t close the tab of this file while tracking as it’s used to read the contents of the file.

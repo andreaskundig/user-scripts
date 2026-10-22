@@ -239,7 +239,8 @@ function parseArticles(htmlString) {
   const articleNodes = doc.querySelectorAll('article');
   articleNodes.forEach(article => {
     const titleAnchor = article.querySelector('a');
-      const lead = article.querySelector('.lt-card-article__lead');
+      // const lead = article.querySelector('.lt-card-article__lead');
+    const lead = article.querySelector('.lt-card-content__description');
     if (titleAnchor) {
       const fullTitle = titleAnchor.textContent.trim();
       const filmTitle = reviewToFilmTitle(fullTitle);
